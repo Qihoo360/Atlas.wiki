@@ -1,5 +1,3 @@
-# Atlas的运行及常见问题
-
 ### 一、运行Atlas
 
 进入/usr/local/mysql-proxy/bin目录，执行下面的命令启动、重启或停止Atlas。

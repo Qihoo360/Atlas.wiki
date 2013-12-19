@@ -58,7 +58,7 @@ daemon = true
 
 keepalive = true
 
-(必备，根据实际情况配置)工作线程数，推荐设置与系统的CPU核数相等
+(必备，根据实际情况配置)工作线程数，推荐设置成系统的CPU核数的2至4倍
 
 event-threads = 4
 

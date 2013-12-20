@@ -29,7 +29,7 @@ sysbench。四台服务器处在同一个网段中。具体的拓扑图如下所
 
 ![tuopu](http://ww2.sinaimg.cn/large/6e5705a5jw1ebozr00ps8j20bx0cf74g.jpg)
 
-有关Atlas系统安装与配置，请参加文档《Atlas的安装》，sysbench直接通过yum安装（yum install sysbench）。
+有关Atlas系统安装与配置，请参考文档《Atlas的安装》，sysbench直接通过yum安装（yum install sysbench）。
 
 ## 4.测试过程
 ### 4.1 Atlas与直连DB性能比较

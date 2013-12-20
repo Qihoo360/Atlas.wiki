@@ -62,7 +62,7 @@ CREATE TABLE sbtest (
 sysbench --test=oltp --num-threads=1 --max-requests=80000 --oltp-test-mode=
 nontrx --db-driver=mysql --mysql-db=my_db --mysql-host=192.168.0.13 --mysql-port=3306 --mysql-user=buck --mysql-password=buck --oltp-nontrx-mode=select --db-ps-mode=disable prepare (run,cleanup)
 
-利用sysbench测试了并发线程个数不同的情况下，分别执行80000次select，update和insert三种操作。测试连接Atlas和直连DB这两种情况下的QPS（QPS越大，系统性能越好），每组数据重复测试三次后去平均值，具体数据对比如下表所示：
+利用sysbench测试了并发线程个数不同的情况下，分别执行80000次select，update和insert三种操作。测试连接Atlas和直连DB这两种情况下的QPS（QPS越大，系统性能越好），每组数据重复测试三次后取平均值，具体数据对比如下表所示：
 
 ![qpsduibi](http://ww2.sinaimg.cn/large/6e5705a5jw1ebp44004t2j20il0azgmy.jpg)
 

@@ -72,7 +72,7 @@ nontrx --db-driver=mysql --mysql-db=my_db --mysql-host=192.168.0.13 --mysql-port
 
 从表一可以看出，当sysbench的并发测试线程较少时，连接Atlas和直连DB的QPS差距较大。这主要是因为当sysbench并发线程少时，Atlas的性能没有得到充分的发挥，sysbench只有很少的线程向Atlas发送请求，此时网络延迟对QPS的影响是最主要的。当sysbench的并发测试线程较大时，此时Atlas的性能就得到了充分的发挥，此时QPS的对比是连接Atlas与直连DB性能对比的真实的反应，网络延迟对QPS的影响作用就显得很小了。从表一数据来看，通过Atlas发送select请求时的QPS是直连DB时60%左右，而update和insert请求对应的QPS则更高一些，相当于直连DB时的80%左右。由此看来利用Atlas转发SQL请求带来的性能下降虽有下降，但完全可以接受。
 
-从表二可以看出，在sysbench的并发测试线程较少的情况下，连接Atlas和直连DB时完成每条SQL操作的时间差距较大，造成这种结果的原因也是由于Atlas性能未充分发挥，网络延迟起了主要作用。当sysbench并发测试线程较高时，Atlas的性能充分发挥，此时完成每条SQL操作的时间差距对比，才是Atlas的真正性能反应。通过Atlas发送SQL请求时的每条操作完成时间大约是直连DB时1.5倍，由此看来利用Atlas转发SQL请求带来的时间延迟不是非常明显，同样也是完全可以接受。
+从表二可以看出，在sysbench的并发测试线程较少的情况下，连接Atlas和直连DB时完成每条SQL操作的时间差距较大，造成这种结果的原因也是由于Atlas性能未充分发挥，网络延迟起了主要作用。当sysbench并发测试线程较高时，Atlas的性能充分发挥，此时完成每条SQL操作的时间差距对比，才是Atlas的真正性能反映。通过Atlas发送SQL请求时的每条操作完成时间大约是直连DB时1.5倍，由此看来利用Atlas转发SQL请求带来的时间延迟不是非常明显，同样也是完全可以接受。
 
 ### 4.2event-threads参数对Atlas性能影响
 

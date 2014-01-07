@@ -17,7 +17,8 @@
 2. 累计发言15000人次以上，平均每天发言120条左右
 3. 累计收集问题56条，已解决42条，另有6条列入计划
 4. 至少有14家公司已经应用于生产环境(部分用户不愿透露相关信息)
-5. ChangeLog：
+
+四、ChangeLog：
 2.0.4
 *修正set character_[client|results|connection]的bug
 

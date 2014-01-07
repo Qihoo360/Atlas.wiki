@@ -7,7 +7,7 @@
 2. Watch	 360
 3. Star          462
 4. Fork          232
-5. Issues	 29
+5. Issues	 32
 6. Pull Requests 1
 7. Release Version 7
 注：以上统计来源于历史记录，后项目被重置丢失

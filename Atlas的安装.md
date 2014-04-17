@@ -35,10 +35,6 @@ admin-username = user
 
 admin-password = pwd
 
-(必备，默认值即可)实现管理接口的Lua脚本所在路径
-
-admin-lua-script = /usr/local/mysql-proxy/lib/mysql-proxy/lua/admin.lua
-
 (必备，根据实际情况配置)主库的IP和端口
 
 proxy-backend-addresses = 192.168.0.12:3306
@@ -73,10 +69,6 @@ log-path = /usr/local/mysql-proxy/log
 (必备，根据实际情况配置)SQL日志的开关，可设置为OFF、ON、REALTIME，OFF代表不记录SQL日志，ON代表记录SQL日志，REALTIME用于调试，代表记录SQL日志且实时写入磁盘，默认为OFF
 
 sql-log = OFF
-
-(必备)实例名称，用于同一台机器上多个Atlas实例间的区分
-
-instance = test
 
 (必备，默认值即可)Atlas监听的工作接口IP和端口
 

@@ -66,7 +66,7 @@ log-level = message
 
 log-path = /usr/local/mysql-proxy/log
 
-(必备，根据实际情况配置)SQL日志的开关，可设置为OFF、ON、REALTIME，OFF代表不记录SQL日志，ON代表记录SQL日志，REALTIME用于调试，代表记录SQL日志且实时写入磁盘，默认为OFF
+(必备，根据实际情况配置)SQL日志的开关，可设置为OFF、ON、REALTIME，OFF代表不记录SQL日志，ON代表记录SQL日志，该模式下日志刷新是基于缓冲区的，当日志填满缓冲区后，才将日志信息刷到磁盘。REALTIME用于调试，代表记录SQL日志且实时写入磁盘，默认为OFF
 
 sql-log = OFF
 

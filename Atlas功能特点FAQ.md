@@ -40,3 +40,11 @@ A: 这实在是个难以回答的问题，性能，稳定性，可靠性，易�
 **11.在使用Atlas的过程中，发现了Atlas存在的bug或者对Atlas有新的功能需求，如何反馈给开发者？**
 
 对于用户反馈的bug，我们非常重视。欢迎用户将bug的复现的环境、步骤和运行截图发邮件至zhuchao[AT]360.cn。同时如果用户在实际的应用场景中，对Atlas有新的功能需求，也可以向我们发邮件，我们将及时回复。另外有热心网友建了QQ群326544838，开发者也已经加入，方便讨论。
+**12.java程序连接Atlas出现乱码问题**
+
+把jdbc连接中的amp;删除掉，例如：将
+
+jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true\&amp;characterEncoding=utf-8\&amp;autoReconnect=true  
+修改为：
+
+jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true&characterEncoding=utf-8&autoReconnect=true 

@@ -49,3 +49,9 @@ jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true\&amp;characterEncoding=utf
 修改为：
 
 jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true&characterEncoding=utf-8&autoReconnect=true 
+
+**13.监控主从同步之间的延迟?**
+
+热心的网友已经通过脚本实现了通过调用Atlas提供的接口，来监控主从之间的同步，并做上下线从库的操作。有需要的同学参看：
+
+https://github.com/chenzhe07/Atlas_auto_setline

@@ -72,6 +72,10 @@ log-path = /usr/local/mysql-proxy/log
 
 sql-log = OFF
 
+(可选项，可不设置）慢日志输出设置。当设置了该参数时，则日志只输出执行时间超过sql-log-slow（单位：ms)的日志记录。不设置该参数则输出全部日志。
+
+sql-log-slow = 10
+
 (必备，默认值即可)Atlas监听的工作接口IP和端口
 
 proxy-address = 0.0.0.0:1234

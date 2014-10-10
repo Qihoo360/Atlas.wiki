@@ -38,7 +38,7 @@ sysbench。四台服务器处在同一个网段中。具体的拓扑图如下所
 
 sysbench --test=oltp --num-threads=1 --max-requests=80000--oltp-test-mode= nontrx --db-driver=mysql --mysql-db=my_db --mysql-host=192.168.0.12 --mysql-port=1234 --mysql-user=buck --mysql-password=buck --oltp-nontrx-mode=select --db-ps-mode=disable prepare (run,cleanup)
 
-上述命令是sysbench执行80000次随机select操作，这80000此操作都是非事务的。通过修改--oltp-nontrx-mode选项，可以执行update和insert操作。通过修改--num-threads参数，可以调整并发测试线程的个数。sysbench创建表的语句是：
+上述命令是sysbench执行80000次随机select操作，这80000次操作都是非事务的。通过修改--oltp-nontrx-mode选项，可以执行update和insert操作。通过修改--num-threads参数，可以调整并发测试线程的个数。sysbench创建表的语句是：
 
 CREATE TABLE sbtest (
 

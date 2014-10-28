@@ -31,7 +31,7 @@ A: 这实在是个难以回答的问题，性能，稳定性，可靠性，易�
 
 **9.Atlas支持mysql的prepare特性吗？**
 
-目前Atlas还不支持此特性，但打算在后续版本中支持。
+目前Atlas部分支持prepare功能，支持java,python,PHP(PDO方式）。
 
 **10.Altas支持多个主库的运行模式吗？**
 

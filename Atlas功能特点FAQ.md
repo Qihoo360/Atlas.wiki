@@ -55,3 +55,7 @@ jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true&characterEncoding=utf-8&au
 热心的网友已经通过脚本实现了通过调用Atlas提供的接口，来监控主从之间的同步，并做上下线从库的操作。有需要的同学参看：
 
 https://github.com/chenzhe07/Atlas_auto_setline
+
+**14.java程序连接Atlas发现不能读写分离，所有的请求都发向主库，这是为什么？
+
+检查一下java框架，是不是默认将autocommit设置为0了，很多java框架将语句都封装在一个事务中，而Atlas会将事务请求都发向主库。

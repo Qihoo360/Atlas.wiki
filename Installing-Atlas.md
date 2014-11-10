@@ -43,7 +43,7 @@ proxy-read-only-backend-addresses = 192.168.0.13:3306@2,192.168.0.14:3306
 password encrypt by /usr/loca/mysql-proxy/bin/encrypt. For example,the username is: myuser, and the password is:mypwd 
 (encrypted ciphertext is:HJBoxfRsjeI=). 
 
-pwds = myuser:HJBoxfRsjeI= 
+pwds = myuser:HJBoxfRsjeI=,myuser2:RePBqJ+5gI4=
 
 (Necessary, the default value is ok) if the value is true,Atlas run as a daemon. 
 

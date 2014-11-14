@@ -4,9 +4,7 @@ Yes, you can set charset through the config option(charset) in config file.
 
 ### 2. Does Atlas support database transaction? 
 
-Yes, if the mysql client is in a transaction and quit unexpectedly, Atlas will destory the connection and rollback
- 
-the transaction, assure ACID of the transaction. 
+Yes, if the mysql client is in a transaction and quit unexpectedly, Atlas will destory the connection and rollback the transaction, assure ACID of the transaction. 
 
 ### 3.Atlas can split reading/writing requests, but sometimes I want send the reading requests to master and don't use transaction. How can I do? 
 

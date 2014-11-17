@@ -5,7 +5,7 @@ Atlas is a MySQL protocol-based database middleware project. In the view of the 
 
 ![The Architecture Of Atlas（2）](http://ww4.sinaimg.cn/mw690/6e5705a5jw1eme3uwcv73j209l09lglp.jpg)
 
-### The thread model of Atlas
+### The Thread Model of Atlas
 
    When Atlas start, it will create multiple threads.One of them is the main thread, the others are working threads. The main thread is responsible for monitoring the connecting requests from clients, and the working thread only monitor the command request from the main thread.
 

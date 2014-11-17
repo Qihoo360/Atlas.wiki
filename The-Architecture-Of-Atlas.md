@@ -1,3 +1,0 @@
-### An Overview of Atlas Architecture
-Atlas is a MySQL protocol-based database middleware project. In the view of the database, Atlas is a mysql client.But in the view of mysql client, Atlas is a database server.Atlas has a connection pool to every mysql database.After finishing the client request, Atlas will give the connection back to the connection pool. The picture below depicts the overall architecture of Atlas.
-![jiagou1](http://ww3.sinaimg.cn/large/6e5705a5jw1ebq51i3fhqj20ji0jjwg9.jpg)

@@ -78,6 +78,10 @@ execution time more than sql-log-slow (ms) logging. Do not set this parameter, w
 
 sql-log-slow = 10 
 
+(Necessary, set value according to the actual situation) close the inactive client connections after ‘wait_timeout’ seconds
+
+wait-timeout =  10
+
 (Necessary, the default value is ok) The work port of Atlas 
 
 proxy-address = 0.0.0.0:1234 

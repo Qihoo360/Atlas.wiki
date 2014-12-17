@@ -126,4 +126,4 @@ lvs-ips = 192.168.1.1
 
   select * from help;
 
-5.  If you have any problem with the installation of Atlas, send email(g-atlas@360.cn) to us, we are glad to help you solving the problem.
+5.  If you have any problem with the installation of Atlas, send email(g-atlas[at]360.cn) to us, we are glad to help you solving the problem.

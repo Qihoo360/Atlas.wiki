@@ -77,6 +77,10 @@ sql-log = OFF
 
 sql-log-slow = 10
 
+(可选项，可不设置）关闭不活跃的客户端连接设置。当设置了该参数时，Atlas会主动关闭经过'wait-timeout'时间后一直未活跃的连接。单位：秒
+
+wait-timeout = 10
+
 (必备，默认值即可)Atlas监听的工作接口IP和端口
 
 proxy-address = 0.0.0.0:1234

@@ -54,7 +54,7 @@ sysbench --test=oltp \
          --mysql-password=buck \
          --oltp-nontrx-mode=select \
          --db-ps-mode=disable \
-         prepare                            # (run,cleanup)
+         prepare (run,cleanup)
 ```
 
 上述命令是sysbench执行80000次随机select操作，这80000次操作都是非事务的。
@@ -89,7 +89,7 @@ sysbench --test=oltp \
          --mysql-password=buck \
          --oltp-nontrx-mode=select \
          --db-ps-mode=disable \
-         prepare                      # (run,cleanup)
+         prepare (run,cleanup)
 ```
 利用sysbench测试了并发线程个数不同的情况下，分别执行80000次 select，update 和 insert 三种操作。
 测试连接 Atlas 和直连 DB 这两种情况下的 QPS（**QPS越大，系统性能越好**），

@@ -23,16 +23,6 @@ sudo rpm –i Atlas-XX.el6.x86_64.rpm安装。
 ###3. 源码安装Atlas
    对Atlas系统不太熟悉的新用户，推荐使用rpm包的安装Atlas。对于想源码编译安装Atlas的用户，可参考http://blog.qixingzhong.com/2013/09/centos-install-atlas.html 提供的安装方式进行安装。注意：Atlas为了提升内存管理效率，使用了jemalloc库，源码编译的时候需要额外安装jemalloc库。
 
-如果是安装sharding分支的Atlas还需要安装lemon:
-
-```
-git clone https://github.com/winkyao/lemon
-cd lemon
-makdir build && cd build && cmake ..
-make
-sudo make install
-```
-
 ##二、配置文件修改
 
 Atlas运行需要依赖一个配置文件（test.cnf）。在运行Atlas之前，需要对该文件进行配置。Atlas的安装目录是/usr/local/mysql-proxy，进入安装目录下的conf目录，可以看到已经有一个名为test.cnf的默认配置文件，我们只需要修改里面的某些配置项，不需要从头写一个配置文件。

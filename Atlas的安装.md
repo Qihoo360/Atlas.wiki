@@ -5,6 +5,16 @@
 
 sudo rpm –i Atlas-XX.el6.x86_64.rpm安装。
 
+如果是安装sharding分支的Atlas还需要安装lemon:
+
+```
+git clone https://github.com/winkyao/lemon
+cd lemon
+makdir build && cd build && cmake ..
+make
+sudo make install
+```
+
 ###注意事项：
 (1).Atlas只能安装运行在64位的系统上。
 

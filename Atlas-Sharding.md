@@ -418,6 +418,14 @@ mysql> /*master*/select * from sharding_test where id <= 999 limit 1;
 +----+------+------+----------+----------+
 1 row in set (0.00 sec)
 
+mysql> /*master*/select * from sharding_test limit 1;
++----+------+------+----------+----------+
+| id | name | age  | birthday | nickname |
++----+------+------+----------+----------+
+|  1 | test |    0 | NULL     | NULL     |
++----+------+------+----------+----------+
+1 row in set (0.00 sec)
+
 mysql> /*master*/select * from sharding_test where id <= 999 order by id desc;
 +-----+------+------+----------+----------+
 | id  | name | age  | birthday | nickname |

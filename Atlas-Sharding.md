@@ -13,7 +13,7 @@ git pull origin sharding
 ```
 git clone https://github.com/winkyao/lemon
 cd lemon
-makdir build && cd build && cmake ..
+mkdir build && cd build && cmake ..
 make
 sudo make install
 ```

@@ -3,7 +3,7 @@
 sharding是以sharding分支发布的:
 
 ```
-git clone https://github.com/winkyao/Atlas.git
+git clone https://github.com/Qihoo360/Atlas.git
 git checkout sharding
 git pull origin sharding
 ```

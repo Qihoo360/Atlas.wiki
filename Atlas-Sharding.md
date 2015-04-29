@@ -1,3 +1,7 @@
+## rpm 包安装(推荐)
+
+请到 https://github.com/Qihoo360/Atlas/releases/ 下载相应的rpm包(Sharding2.2.1)直接安装即可.
+
 ## 源码安装
 
 sharding是以sharding分支发布的:

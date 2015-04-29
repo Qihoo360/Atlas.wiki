@@ -1,4 +1,4 @@
-Sharding当前是Atlas的分布式分支, 是Atlas最近重点开发的功能. (source code)[https://github.com/Qihoo360/Atlas/tree/sharding]
+Sharding当前是Atlas的分布式分支, 是Atlas最近重点开发的功能. [source code](https://github.com/Qihoo360/Atlas/tree/sharding)
 
 ## rpm 包安装(推荐)
 

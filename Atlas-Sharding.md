@@ -142,7 +142,7 @@ Atlas sharding只对sql语句提供有限的支持, 目前支持基本的Select,
 * ON
 * Count, Max, Min等函数
 
-这些语句Atlas会返回"ERROR 1105 (HY000): Proxy Warning - Sharing Hit Multi Dbgroup Not Support SQL"错误. 请不要在Sharding的表上使用这些特性, 如果对这种特性有需求请不要让此表sharding. 
+请不要在Sharding的表上使用这些特性, 如果对这种特性有需求请不要让此表sharding. 
 
 #### 注意:
 

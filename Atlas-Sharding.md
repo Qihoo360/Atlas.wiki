@@ -251,8 +251,10 @@ shard-key = id
 groups = 0:0-999,1:1000-1999
 
 [group-0]
-proxy-backend-addresses=127.0.0.1:3307  # master
-proxy-read-only-backend-addresses=127.0.0.1:3308 # slave
+# master
+proxy-backend-addresses=127.0.0.1:3307
+# slave
+proxy-read-only-backend-addresses=127.0.0.1:3308
 
 [group-1]
 proxy-backend-addresses=127.0.0.1:3309

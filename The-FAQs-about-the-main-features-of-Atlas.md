@@ -35,7 +35,7 @@ support the modes like: a master and a slave, a master and multi-slaves.
 
 You should modify the connection mode of jdbc. For example: 
 
-jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true&characterEncoding=utf-8&autoReconnect=true 
+jdbc:mysql://10.10.10.37:3306/user_db?useUnicode=true&amp;characterEncoding=utf-8&amp;autoReconnect=true 
 
 change to 
 

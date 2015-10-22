@@ -1,4 +1,4 @@
-## 1. Install Atlas in Redhad/Centos (recommended) 
+## 1. Install Atlas in Redhat/Centos (recommended) 
 Download the latest version of the RPM package from https://github.com/Qihoo360/Atlas/releases , and then run 
 
 ```sh

@@ -21,7 +21,7 @@ sudo rpm –i Atlas-XX.el6.x86_64.rpm安装。
 下载DEB包后用dpkg -i安装即可。
 
 ###3. 源码安装Atlas
-   对Atlas系统不太熟悉的新用户，推荐使用rpm包的安装Atlas。对于想源码编译安装Atlas的用户，可参考http://blog.qixingzhong.com/2013/09/centos-install-atlas.html[博客地址打不开] 提供的安装方式进行安装。注意：Atlas为了提升内存管理效率，使用了jemalloc库，源码编译的时候需要额外安装jemalloc库。
+   对Atlas系统不太熟悉的新用户，推荐使用rpm包的安装Atlas。对于想源码编译安装Atlas的用户，可参考http://blog.qixingzhong.com/2013/09/centos-install-atlas.html [博客地址打不开] 提供的安装方式进行安装。注意：Atlas为了提升内存管理效率，使用了jemalloc库，源码编译的时候需要额外安装jemalloc库。
 
 ##二、配置文件修改
 

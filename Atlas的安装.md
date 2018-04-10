@@ -1,5 +1,5 @@
-##一、	安装
-###1. RedHat/CentOS下安装Atlas（推荐方式）
+## 一、	安装
+### 1. RedHat/CentOS下安装Atlas（推荐方式）
 
 从https://github.com/Qihoo360/Atlas/releases 页面下载最新版RPM包，然后执行：
 
@@ -7,7 +7,7 @@ sudo rpm –i Atlas-XX.el6.x86_64.rpm安装。
 
 
 
-###注意事项：
+### 注意事项：
 (1).Atlas只能安装运行在64位的系统上。
 
 (2).Centos 5.X安装 Atlas-XX.el5.x86_64.rpm，Centos 6.X安装Atlas-XX.el6.x86_64.rpm。
@@ -16,18 +16,18 @@ sudo rpm –i Atlas-XX.el6.x86_64.rpm安装。
 
 (4).后端mysql版本应大于5.1，建议使用Mysql 5.6
 
-###2. Debian/Ubuntu下安装Atlas
+### 2. Debian/Ubuntu下安装Atlas
 
 下载DEB包后用dpkg -i安装即可。
 
-###3. 源码安装Atlas
+### 3. 源码安装Atlas
    对Atlas系统不太熟悉的新用户，推荐使用rpm包的安装Atlas。对于想源码编译安装Atlas的用户，可参考http://blog.qixingzhong.com/2013/09/centos-install-atlas.html [博客地址打不开] 提供的安装方式进行安装。注意：Atlas为了提升内存管理效率，使用了jemalloc库，源码编译的时候需要额外安装jemalloc库。另外，libevent和jemalloc的版本都不宜过高，否则在编译时过程中可能会出错。
 
-##二、配置文件修改
+## 二、配置文件修改
 
 Atlas运行需要依赖一个配置文件（test.cnf）。在运行Atlas之前，需要对该文件进行配置。Atlas的安装目录是/usr/local/mysql-proxy，进入安装目录下的conf目录，可以看到已经有一个名为test.cnf的默认配置文件，我们只需要修改里面的某些配置项，不需要从头写一个配置文件。
 
-###1.配置范例及说明如下：
+### 1.配置范例及说明如下：
 
 [mysql-proxy]
 
@@ -106,7 +106,7 @@ client-ips = 127.0.0.1, 192.168.1
 
 lvs-ips = 192.168.1.1
 
-###2.	重要配置说明
+### 2.	重要配置说明
 
 以下几项配置参数对性能和正常运行起到重要作用，需要正确设置。
 
@@ -118,7 +118,7 @@ event-threads项设置，过小无法充分发挥多核CPU的性能，过大造�
 
 min-idle-connections项设置，过小则在高并发下会有报错，过大虽然不报错但在测试时不容易看出读写分离效果，推荐设置为比客户端的并发峰值稍大，详见《配置参数详解》。上面的配置范例是针对Atlas 2.X版本，没有该选项。对于Atlas 1.X版本的配置文件，需要加入该配置选项。
 
-###3. 可选配置说明
+### 3. 可选配置说明
 
 以下几项可以设置，也可以使用默认值，区别不大。
 

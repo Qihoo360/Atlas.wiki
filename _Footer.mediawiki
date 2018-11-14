@@ -8,7 +8,7 @@ proxy-backend-addresses = 192.168.1.1:3306
 #从库
 proxy-read-only-backend-addresses = 192.168.1.2:3306@1
 #用户名和密码配置项，需要和主从复制配置的用户名和密码配置一样
-pwds = user1:+jKsgB3YAG8=, user2:GS+tr4TPgqc=
+r1:+jKsgB3YAG8=, user2:GS+tr4TPgqc=
 #后台运行
 daemon = true
 keepalive = false
